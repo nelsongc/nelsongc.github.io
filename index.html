@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firecode - Desarrollo de Software</title>
+    <meta name="description" content="Firecode ofrece servicios de desarrollo de software con más de 17 años de experiencia en aplicaciones móviles iOS/Android, sistemas web y soluciones empresariales.">
+    <meta name="keywords" content="desarrollo software, iOS, Android, web development, aplicaciones móviles, sistemas empresariales, Firecode">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem 0;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .profile {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .experience-badge {
+            background: linear-gradient(45deg, #3498db, #2980b9);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 25px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 1rem 0;
+        }
+
+        .main-content {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+        }
+
+        .section {
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .tech-category {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid #3498db;
+        }
+
+        .tech-category h3 {
+            color: #2c3e50;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .tech-list {
+            list-style: none;
+        }
+
+        .tech-list li {
+            padding: 0.3rem 0;
+            color: #555;
+        }
+
+        .tech-list li:before {
+            content: "▸ ";
+            color: #3498db;
+            font-weight: bold;
+        }
+
+        .projects-highlight {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .projects-highlight h2 {
+            border-bottom: none;
+            margin-bottom: 1rem;
+        }
+
+        .contact-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+
+        .contact-item {
+            background: #f8f9fa;
+            padding: 1rem 2rem;
+            border-radius: 10px;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            border-color: #3498db;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: rgba(255, 255, 255, 0.8);
+            margin-top: 2rem;
+        }
+
+        .footer-links {
+            margin-top: 1rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            margin: 0 1rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .tech-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="profile">
+                <h1>Firecode</h1>
+                <p class="subtitle">Desarrollo de Software</p>
+                <div class="experience-badge">17+ años de experiencia (2008-2025)</div>
+                <p>Ofrecemos servicios de desarrollo de aplicaciones móviles iOS/Android, sistemas web y soluciones empresariales personalizadas.</p>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="section">
+                <h2>Acerca de Nosotros</h2>
+                <p>Firecode es una empresa de desarrollo de software con más de 17 años de experiencia en la industria. Trabajamos con una amplia gama de tecnologías y plataformas, desde aplicaciones móviles nativas hasta sistemas web complejos y aplicaciones empresariales.</p>
+                <p>Ofrecemos soluciones de software personalizadas para diversos sectores incluyendo deportes, salud, educación, comercio, logística y entretenimiento.</p>
+            </div>
+
+            <div class="section">
+                <h2>Áreas de Especialización</h2>
+                <div class="tech-grid">
+                    <div class="tech-category">
+                        <h3>Desarrollo Móvil</h3>
+                        <ul class="tech-list">
+                            <li>iOS (Swift, Objective-C)</li>
+                            <li>Android (Kotlin, Java)</li>
+                            <li>Apps nativas</li>
+                            <li>Publicación en stores</li>
+                        </ul>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Desarrollo Web</h3>
+                        <ul class="tech-list">
+                            <li>Laravel (PHP)</li>
+                            <li>Node.js</li>
+                            <li>FastAPI (Python)</li>
+                            <li>Angular</li>
+                            <li>HTML5, CSS3, JavaScript</li>
+                        </ul>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Bases de Datos</h3>
+                        <ul class="tech-list">
+                            <li>MySQL</li>
+                            <li>Firebase</li>
+                            <li>SQLite</li>
+                            <li>Diseño de bases de datos</li>
+                        </ul>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Servicios en la Nube</h3>
+                        <ul class="tech-list">
+                            <li>Firebase</li>
+                            <li>AWS</li>
+                            <li>APIs REST</li>
+                            <li>Scraping y automatización</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="projects-highlight">
+            <h2>Servicios que Ofrecemos</h2>
+            <p>Desarrollamos soluciones de software personalizadas para diferentes necesidades:</p>
+            <br>
+            <p><strong>Aplicaciones Móviles:</strong> iOS y Android nativas con publicación en stores</p>
+            <p><strong>Sistemas Web:</strong> Plataformas web responsivas y escalables</p>
+            <p><strong>Aplicaciones Empresariales:</strong> Sistemas de gestión y automatización</p>
+            <p><strong>APIs y Servicios:</strong> Integración de sistemas y servicios web</p>
+            <p><strong>Consultoría Técnica:</strong> Asesoramiento en arquitectura y tecnología</p>
+        </div>
+
+        <div class="contact-section">
+            <h2>Contacto Profesional</h2>
+            <p>¿Interesado en nuestros servicios? Estamos disponibles para proyectos de desarrollo de software.</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>Email</strong><br>
+                    <a href="mailto:nelsongarcia.dev@gmail.com">nelsongarcia.dev@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <strong>Modalidad</strong><br>
+                    Trabajo remoto y presencial
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Firecode - Desarrollo de Software</p>
+            <div class="footer-links">
+                <a href="terminos.html">Términos y Condiciones</a>
+                <a href="privacidad.html">Política de Privacidad</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
